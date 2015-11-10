@@ -3,7 +3,7 @@
 
 Dircproxy is currently maintained by Francois Harvey and Noel Shrum.
 
-dircproxy was originally written by Scott James Remnant <scott at netsplit dot com>,
+dircproxy was originally written by Scott James Remnant scott at netsplit dot com,
 with the occasional patch from the odd random individual.
 
 Thanks to all contributor :
